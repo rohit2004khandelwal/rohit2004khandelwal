@@ -33,7 +33,6 @@ A Computer Science student at **MSIT Delhi**, passionate about building meaningf
 - 🚀 Full Stack Development
 - 🤖 AI & Machine Learning
 - 🧠 Data Structures & Algorithms
-- 🏆 Hackathons & Innovation
 - 💡 Building real-world applications
 
 **My philosophy:** Don't just learn technology. Build something with it.
@@ -156,40 +155,6 @@ A productivity-focused application for managing notes and information.
 
 ---
 
-<h2 align="center">🏆 THE HACKATHON JOURNEY</h2>
-
-<div align="center">
-
-| HACKATHON | MILESTONE |
-|:---|:---|
-| Juspay Hackathon | Round 3 |
-| Walmart Sparkathon 2025 | Participant |
-| Flipkart Grid 7.0 | Participant |
-| SBI Life Ideathon | Team Saviours |
-| Code for Bharat Season 2 | Participant |
-| D3CODE 2025 | Participant |
-| CodeVeda | Participant |
-
-</div>
-
----
-
-<h2 align="center">🎯 CURRENTLY IN DEVELOPMENT</h2>
-
-<div align="center">
-
-| MISSION | STATUS |
-|:---|:---|
-| Full Stack Development | ⚡ Ongoing |
-| Advanced DSA | ⚡ Ongoing |
-| AI Integration | ⚡ Exploring |
-| System Design | ⚡ Learning |
-| Building Real Products | 🚀 Always |
-
-</div>
-
----
-
 <h2 align="center">🎮 THE HUMAN SIDE</h2>
 
 <div align="center">
@@ -200,7 +165,7 @@ A productivity-focused application for managing notes and information.
 
 🧠 Exploring new technologies
 
-🚀 Participating in hackathons
+🚀 Turning ideas into reality
 
 ☕ Debugging things that worked yesterday
 
